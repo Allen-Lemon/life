@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="回眸 · 千手幻影 — 敦煌神女插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141850"/><stop offset=".55" stop-color="#28185c"/><stop offset="1" stop-color="#080a20"/></linearGradient>
+    <radialGradient id="moon" cx="42%" cy="38%" r="66%"><stop offset="0" stop-color="#fff7e0"/><stop offset=".45" stop-color="#ffdf9e"/><stop offset="1" stop-color="#f0a557"/></radialGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#ffc56e" stop-opacity="0"/><stop offset=".72" stop-color="#ffc56e" stop-opacity=".55"/><stop offset="1" stop-color="#ff6a4d" stop-opacity="0"/></radialGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a4d"/><stop offset=".55" stop-color="#ff6a4d"/><stop offset="1" stop-color="#ffe9d6"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff6a4d"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="420" r="300" fill="url(#halo)"/>
+  <circle cx="400" cy="420" r="176" fill="url(#moon)" opacity=".85"/>
+  <circle cx="400" cy="420" r="218" fill="none" stroke="#ffe0a8" stroke-opacity=".35" stroke-width="3" stroke-dasharray="4 16"/>
+  <g opacity=".3" fill="#ff8a4d">
+    <path d="M520 560 C 590 520, 650 460, 690 380 L 700 396 C 664 470, 604 534, 536 580 Z"/>
+    <path d="M560 640 C 650 610, 710 560, 756 490 L 764 510 C 720 580, 656 634, 572 668 Z"/>
+  </g>
+  <g opacity=".22" fill="#ffb066">
+    <path d="M280 560 C 210 520, 150 460, 110 380 L 100 396 C 136 470, 196 534, 264 580 Z"/>
+    <path d="M240 640 C 150 610, 90 560, 44 490 L 36 510 C 80 580, 144 634, 228 668 Z"/>
+  </g>
+  <g>
+    <ellipse cx="400" cy="902" rx="180" ry="20" fill="#04061a" opacity=".6"/>
+    <path d="M400 540 C 320 660, 260 800, 236 886 L 566 886 C 540 790, 480 660, 412 540 Z" fill="url(#skirt)"/>
+    <path d="M330 700 C 366 634, 436 634, 472 700 L 460 744 C 424 696, 378 696, 342 744 Z" fill="#2fc7a8" opacity=".92"/>
+    <path d="M372 488 C 360 532, 360 564, 374 596 L 432 596 C 446 564, 446 532, 434 488 Z" fill="url(#top)"/>
+    <circle cx="403" cy="450" r="36" fill="#ffe2c4"/>
+    <path d="M403 414 C 420 396, 446 400, 452 424 C 444 414, 424 412, 403 414 Z" fill="#1a1030"/>
+    <path d="M366 444 C 372 400, 436 400, 440 444 C 420 428, 386 428, 366 444 Z" fill="#1a1030"/>
+    <circle cx="403" cy="384" r="15" fill="#ffc56e"/>
+    <circle cx="403" cy="366" r="8" fill="#ffe0a8"/>
+    <path d="M372 512 C 320 470, 280 410, 258 332" fill="none" stroke="#ff8a4d" stroke-width="24" stroke-linecap="round"/>
+    <path d="M258 332 l -14 -28 M 258 332 l -30 -8 M 258 332 l -6 26" stroke="#ffe2c4" stroke-width="12" stroke-linecap="round"/>
+    <path d="M434 512 C 474 544, 506 586, 520 630" fill="none" stroke="#ffb066" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="520" cy="630" r="15" fill="#ffe2c4"/>
+  </g>
+  <g fill="#fff6dd">
+    <circle cx="130" cy="140" r="6" opacity=".8"/><circle cx="670" cy="110" r="8" opacity=".7"/><circle cx="700" cy="630" r="5" opacity=".6"/>
+    <circle cx="110" cy="640" r="5" opacity=".6"/><circle cx="250" cy="70" r="4" opacity=".6"/><circle cx="600" cy="300" r="4" opacity=".7"/>
+  </g>
+</svg>

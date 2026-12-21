@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080a20">
+  <meta name="description" content="李诗妍 · 敦煌神女：一舞流云，再舞惊鸿。3D 星辉飘带、莫高窟月轮、祈福莲池与敦煌宝匣，把千年前的风，跳给此刻的你看。">
+  <meta property="og:title" content="李诗妍 · 敦煌神女">
+  <meta property="og:description" content="一舞流云，再舞惊鸿。走进李诗妍的敦煌神女之夜。">
+  <meta property="og:type" content="website">
+  <title>李诗妍 · 敦煌神女｜一舞流云，再舞惊鸿</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080a20'/%3E%3Cpath d='M32 6c2.4 16.4 11.4 25.4 28 26-16.6.6-25.6 9.6-28 26-2.4-16.4-11.4-25.4-28-26 16.6-.6 25.6-9.6 28-26z' fill='%23ffc56e'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Calistoga&family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@600;900&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/scenes-a.css">
+  <link rel="stylesheet" href="css/scenes-b.css">
+  <link rel="stylesheet" href="css/scenes-c.css">
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.remove('no-js');
+      root.classList.add('js', 'is-loading');
+      // 保险丝：即使脚本加载异常，页面也会在 6 秒后自行揭开
+      window.setTimeout(function () {
+        if (!root.classList.contains('is-loaded')) {
+          root.classList.add('is-loaded');
+          root.classList.remove('is-loading');
+          var pre = document.getElementById('preloader');
+          if (pre) pre.classList.add('is-done');
+        }
+      }, 6000);
+    })();
+  </script>
+  <noscript>
+    <style>
+      #preloader, .cursor-glow, .snow-canvas, .dock, .ribbon__toggle, .orbit-controls, .toast { display: none !important; }
+      .reveal, .hero-title__line, .hero-eyebrow, .hero-cn, .hero-desc, .hero-actions, .countdown-card, .hero-hint, .scroll-cue { opacity: 1 !important; translate: none !important; transform: none !important; }
+      .orbit-stage { overflow-x: auto; height: auto; perspective: none; }
+      .orbit-ring { position: static; width: auto; height: auto; margin: 0; transform: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ====== 开场加载 ====== -->
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="正在展开敦煌星夜">
+    <div class="preloader__inner">
+      <div class="preloader__star" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="56" height="56" fill="none">
+          <path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/>
+        </svg>
+      </div>
+      <p class="preloader__brand">李诗妍 <span>SHIYAN</span></p>
+      <p class="preloader__text">正在展开敦煌星夜…</p>
+      <div class="preloader__bar" aria-hidden="true"><span id="preloaderBar"></span></div>
+      <p class="preloader__percent" aria-hidden="true"><span id="preloaderPercent">0</span>%</p>
+    </div>
+  </div>
+
+  <!-- ====== 顶部导航 ====== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="李诗妍 · 敦煌神女，返回首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="28" height="28" fill="none">
+            <path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand__text">李诗妍 <small>SHIYAN</small></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="#wonders" data-nav="wonders">飞天三式</a>
+        <a href="#moments" data-nav="moments">光影瞬间</a>
+        <a href="#wish" data-nav="wish">祈福莲灯</a>
+        <a href="#gift" data-nav="gift">敦煌宝匣</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="开启敦煌氛围音乐">
+          <span class="sound-toggle__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="sound-toggle__label" aria-hidden="true">音乐</span>
+        </button>
+        <a class="btn btn--small btn--primary header-cta" href="#wonders">
+          <span>观舞</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="hero-moon" id="heroMoon" aria-hidden="true"></div>
+      <canvas class="hero-canvas" id="treeCanvas" role="img" aria-label="由万点星光组成的 3D 敦煌飞天场景：飘带绕月而舞，莲台生辉，可以拖动旋转，点击洒下金粉"></canvas>
+      <div class="hero-aurora" aria-hidden="true">
+        <span class="aurora aurora--gold"></span>
+        <span class="aurora aurora--berry"></span>
+        <span class="aurora aurora--pine"></span>
+      </div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-fallback" id="heroFallback" hidden aria-hidden="true">
+        <div class="hero-fallback__glow"></div>
+        <div class="hero-fallback__tree"></div>
+        <div class="hero-fallback__star"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="live-dot" aria-hidden="true"></span>
+            DUNHUANG · MOGAO CAVES <span class="eyebrow__sep" aria-hidden="true">/</span> 敦煌神女
+          </p>
+
+          <h1 class="hero-title" id="heroTitle" aria-label="李诗妍 · 敦煌神女">
+            <span class="hero-title__line hero-title__line--one" aria-hidden="true">李诗妍</span>
+            <span class="hero-title__line hero-title__line--two" aria-hidden="true"><span class="hero-title__latin">Li Shiyan</span>
+              <svg class="hero-title__spark" viewBox="0 0 64 64" width="30" height="30" fill="none" aria-hidden="true">
+                <path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/>
+              </svg>
+            </span>
+          </h1>
+
+          <p class="hero-cn">一舞流云，再舞<strong>惊鸿</strong>。</p>
+          <p class="hero-desc">从莫高窟壁画里走出的神女，彩带当风，莲步生花。拖转面前这片星辉与飘带，看李诗妍把千年前的风，跳给此刻的你看。</p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="#wonders">
+              <span>欣赏舞姿</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+            </a>
+            <button class="btn btn--ghost btn--lg" id="igniteBtn" type="button">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+              <span>点亮星辉</span>
+            </button>
+          </div>
+
+          <div class="countdown-card countdown-card--profile glass" aria-label="舞者档案">
+            <div class="countdown-card__head">
+              <span class="countdown-card__kicker">DANCER PROFILE</span>
+              <span class="countdown-card__date">NO. 026 · MOGAO</span>
+            </div>
+            <div class="countdown">
+              <div class="countdown__unit"><strong>李诗妍</strong><span>姓名</span></div>
+              <div class="countdown__unit"><strong>敦煌舞</strong><span>舞种</span></div>
+              <div class="countdown__unit"><strong>神女</strong><span>篇章</span></div>
+              <div class="countdown__unit"><strong>飞天</strong><span>灵感</span></div>
+            </div>
+            <div class="countdown-card__foot">
+              <span class="mood-tag"><i aria-hidden="true"></i> MOOD · 大漠月色与流云</span>
+              <span class="countdown-card__xmas">一眼千年 · 敦煌入梦</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side-note" aria-hidden="true">
+          <span>NO. 026</span>
+          <i></i>
+          <span>DUNHUANG · 2026</span>
+        </div>
+      </div>
+
+      <div class="hero-hint" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11V6a2 2 0 1 1 4 0v5"/><path d="M13 10V9a2 2 0 1 1 4 0v5.5a6 6 0 0 1-6 6h-1.4a6 6 0 0 1-4.8-2.4L2 14.6a1.8 1.8 0 0 1 2.8-2.2L9 16"/></svg>
+        <span>拖动旋转 <b>·</b> 点击空白处洒下金粉</span>
+      </div>
+
+      <a class="scroll-cue" href="#wonders" aria-label="向下滚动，欣赏李诗妍的敦煌舞姿">
+        <span>SCROLL TO EXPLORE</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ====== 滚动字幕带 ====== -->
+    <div class="ribbon" id="ribbon" aria-label="李诗妍 · 敦煌神女滚动字幕">
+      <button class="ribbon__toggle" id="ribbonToggle" type="button" aria-label="暂停滚动字幕" aria-pressed="false">
+        <svg class="icon-pause" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+        <svg class="icon-play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.9l11.2-7.2a1 1 0 0 0 0-1.8L8.5 3.9A1 1 0 0 0 7 4.8z"/></svg>
+      </button>
+      <div class="ribbon__viewport">
+        <div class="ribbon__track" id="ribbonTrack">
+          <div class="ribbon__group">
+            <span>LI SHIYAN</span><i aria-hidden="true"></i>
+            <span class="is-outline">李诗妍</span><i aria-hidden="true"></i>
+            <span>DUNHUANG · CELESTIAL</span><i aria-hidden="true"></i>
+            <span class="is-outline">流云飞袖 · 一舞惊鸿</span><i aria-hidden="true"></i>
+            <span>MOGAO CAVES</span><i aria-hidden="true"></i>
+            <span class="is-outline">彩带当风 · 莲步生花</span><i aria-hidden="true"></i>
+            <span>CELESTIAL DANCE</span><i aria-hidden="true"></i>
+            <span class="is-outline">一眼千年 · 敦煌入梦</span><i aria-hidden="true"></i>
+          </div>
+          <div class="ribbon__group" aria-hidden="true">
+            <span>LI SHIYAN</span><i></i>
+            <span class="is-outline">李诗妍</span><i></i>
+            <span>DUNHUANG · CELESTIAL</span><i></i>
+            <span class="is-outline">流云飞袖 · 一舞惊鸿</span><i></i>
+            <span>MOGAO CAVES</span><i></i>
+            <span class="is-outline">彩带当风 · 莲步生花</span><i></i>
+            <span>CELESTIAL DANCE</span><i></i>
+            <span class="is-outline">一眼千年 · 敦煌入梦</span><i></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ====== 飞天三式 ====== -->
+    <section class="section wonders" id="wonders" aria-labelledby="wondersTitle">
+      <div class="section-glow section-glow--berry" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__num">01</span> THREE VIRTUES OF THE DANCE <span class="eyebrow__sep" aria-hidden="true">/</span> 飞天三式</p>
+          <h2 class="section-title" id="wondersTitle">一舞之间，<em>看见敦煌</em></h2>
+          <p class="section-lead">三张定格，三种神韵。不是复刻壁画，而是把千年前的风，跳给此刻的你看。</p>
+        </header>
+
+        <div class="wonder-grid">
+          <article class="wonder-card reveal" data-tilt>
+            <div class="wonder-card__glare" aria-hidden="true"></div>
+            <figure class="wonder-media">
+              <img src="assets/dance/photo-01.jpg" alt="李诗妍仰身甩出红黄渐变的彩带，彩带在头顶划出一道虹" width="1080" height="1100" loading="lazy" decoding="async" data-moment-img="0" onerror="this.onerror=null;this.src='assets/dance/fallback-01.svg'">
+              <span class="wonder-index" aria-hidden="true">01</span>
+              <span class="wonder-pill">FLYING RIBBON</span>
+            </figure>
+            <div class="wonder-body">
+              <span class="wonder-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c3-6 6-9 10-9 3 0 4 2 2.5 3.5C13 12 8 11 5 17"/><path d="M21 9c-3 6-6 9-10 9-3 0-4-2-2.5-3.5C11 12 16 13 19 7"/></svg>
+              </span>
+              <h3>流云飞袖 <small>Ribbon dance</small></h3>
+              <p>彩带从指尖甩出，在头顶划出一道虹。仰身的一瞬，仿佛真的腾空而起，把整个舞台都卷成了风。</p>
+            </div>
+          </article>
+
+          <article class="wonder-card reveal" data-tilt data-delay="1">
+            <div class="wonder-card__glare" aria-hidden="true"></div>
+            <figure class="wonder-media">
+              <img src="assets/dance/photo-02.jpg" alt="李诗妍跪坐在舞台上，双掌向前上方舒展，指尖如莲花初绽" width="880" height="950" loading="lazy" decoding="async" data-moment-img="1" onerror="this.onerror=null;this.src='assets/dance/fallback-02.svg'">
+              <span class="wonder-index" aria-hidden="true">02</span>
+              <span class="wonder-pill">LOTUS HANDS</span>
+            </figure>
+            <div class="wonder-body">
+              <span class="wonder-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c1.8 2.6 2.6 5.2 2.6 7.6 0 2.2-1 4-2.6 5.4-1.6-1.4-2.6-3.2-2.6-5.4C9.4 9.2 10.2 6.6 12 4z"/><path d="M4.5 9.5c2.6.6 4.6 1.8 6 3.6 1 1.4 1.4 3 1.3 4.9-2-.3-3.8-1.2-5.2-2.8-1.4-1.6-2.1-3.6-2.1-5.7z"/><path d="M19.5 9.5c-2.6.6-4.6 1.8-6 3.6-1 1.4-1.4 3-1.3 4.9 2-.3 3.8-1.2 5.2-2.8 1.4-1.6 2.1-3.6 2.1-5.7z"/><path d="M3.5 16.5c3 .8 6 .7 8.5-.5 2.5 1.2 5.5 1.3 8.5.5"/></svg>
+              </span>
+              <h3>莲花手印 <small>Lotus mudra</small></h3>
+              <p>双膝落地，指尖却向更远处舒展。腕间的弧度像一朵刚刚盛开的莲，安静，却充满力量。</p>
+            </div>
+          </article>
+
+          <article class="wonder-card reveal" data-tilt data-delay="2">
+            <div class="wonder-card__glare" aria-hidden="true"></div>
+            <figure class="wonder-media">
+              <img src="assets/dance/photo-03.jpg" alt="李诗妍立姿起舞，一手高举兰指，身后的舞者化作流动的虚影" width="920" height="1030" loading="lazy" decoding="async" data-moment-img="2" onerror="this.onerror=null;this.src='assets/dance/fallback-03.svg'">
+              <span class="wonder-index" aria-hidden="true">03</span>
+              <span class="wonder-pill">THOUSAND ECHOES</span>
+            </figure>
+            <div class="wonder-body">
+              <span class="wonder-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.2 5 3.6 7.4 9 9-5.4 1.6-7.8 4-9 9-1.2-5-3.6-7.4-9-9 5.4-1.6 7.8-4 9-9z"/><path d="M19 3.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9.9-2.1z"/></svg>
+              </span>
+              <h3>回眸 · 千手幻影 <small>Echoes of the cave</small></h3>
+              <p>身后的舞者化作流动的影，一抬臂、一回眸，壁画里的神女仿佛带着千年的风，落在这个舞台上。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 3D 光影环 ====== -->
+    <section class="section moments" id="moments" aria-labelledby="momentsTitle">
+      <div class="section-glow section-glow--gold" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow"><span class="eyebrow__num">02</span> MOMENTS IN MOTION <span class="eyebrow__sep" aria-hidden="true">/</span> 光影瞬间</p>
+          <h2 class="section-title" id="momentsTitle">把舞台，折进<em>一圈星轨</em></h2>
+          <p class="section-lead">从演出影像里截下的心动瞬间，围成一圈会旋转的星轨。拖一拖，让它们绕着你转。</p>
+        </header>
+
+        <div class="orbit reveal" id="momentsCarousel" role="region" aria-roledescription="轮播" aria-label="李诗妍的敦煌舞光影瞬间">
+          <div class="orbit-stage">
+            <div class="orbit-glow" aria-hidden="true"></div>
+            <div class="orbit-ring" id="orbitRing">
+              <!-- 由 js/carousel.js 根据 MOMENTS 数据生成，保证无脚本时不出现空白 -->
+              <noscript>
+                <ul class="orbit-noscript">
+                  <li><img src="assets/dance/photo-01.jpg" alt="流云飞袖：李诗妍甩出红黄彩带" onerror="this.onerror=null;this.src='assets/dance/fallback-01.svg'"></li>
+                  <li><img src="assets/dance/photo-02.jpg" alt="莲花手印：李诗妍跪姿舒展双掌" onerror="this.onerror=null;this.src='assets/dance/fallback-02.svg'"></li>
+                  <li><img src="assets/dance/photo-03.jpg" alt="千手幻影：李诗妍立姿起舞" onerror="this.onerror=null;this.src='assets/dance/fallback-03.svg'"></li>
+                </ul>
+              </noscript>
+            </div>
+            <div class="orbit-floor" aria-hidden="true"></div>
+          </div>
+
+          <div class="orbit-caption glass" aria-live="polite" aria-atomic="true">
+            <span class="orbit-caption__num" id="orbitNum" aria-hidden="true">01</span>
+            <div class="orbit-caption__text">
+              <p class="orbit-caption__kicker" id="orbitKicker">THE RIBBON</p>
+              <h3 id="orbitTitle">流云飞袖</h3>
+              <p id="orbitDesc">彩带划过头顶，像一道不服输的虹。</p>
+            </div>
+          </div>
+
+          <div class="orbit-controls">
+            <div class="orbit-controls__buttons">
+              <button class="icon-btn" id="orbitPrev" type="button" aria-label="上一个瞬间">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+              </button>
+              <button class="icon-btn icon-btn--accent" id="orbitToggle" type="button" aria-label="暂停自动旋转" aria-pressed="false">
+                <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.9l11.2-7.2a1 1 0 0 0 0-1.8L8.5 3.9A1 1 0 0 0 7 4.8z"/></svg>
+              </button>
+              <button class="icon-btn" id="orbitNext" type="button" aria-label="下一个瞬间">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div class="orbit-dots" id="orbitDots" role="group" aria-label="选择瞬间"></div>
+            <p class="orbit-counter" aria-hidden="true"><b id="orbitIndex">01</b><span>/ 06</span></p>
+          </div>
+          <p class="orbit-hint">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>
+            拖动旋转 · 左右滑动切换 · 点击卡片聚焦
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 祈福莲灯 ====== -->
+    <section class="section wish" id="wish" aria-labelledby="wishTitle">
+      <div class="section-glow section-glow--pine" aria-hidden="true"></div>
+      <div class="container">
+        <div class="wish-grid">
+          <div class="wish-copy reveal">
+            <p class="eyebrow"><span class="eyebrow__num">03</span> LANTERN WISHES <span class="eyebrow__sep" aria-hidden="true">/</span> 祈福莲灯</p>
+            <h2 class="section-title" id="wishTitle">把祝福，<em>点亮在月下莲池</em></h2>
+            <p class="section-lead">写一句想对诗妍说的话，挑一盏喜欢的莲灯。它会亮在月下的莲池里，也会被这个夜晚好好记住。</p>
+
+            <form class="wish-form glass" id="wishForm" novalidate>
+              <div class="field">
+                <label for="wishName">你的称呼 <small>选填</small></label>
+                <input id="wishName" name="name" type="text" maxlength="12" autocomplete="nickname" placeholder="比如：守灯人">
+              </div>
+
+              <div class="field">
+                <div class="field__label-row">
+                  <label for="wishText">给诗妍的祝福</label>
+                  <span class="field__counter" id="wishCounter" aria-hidden="true">0 / 40</span>
+                </div>
+                <textarea id="wishText" name="wish" rows="3" maxlength="40" required aria-describedby="wishHelp wishError" placeholder="愿你在舞台上，永远像飞天一样自在发光。"></textarea>
+                <p class="field__help" id="wishHelp">写短一点也没关系，真心的祝福都会发光。</p>
+                <p class="field__error" id="wishError" role="alert" hidden></p>
+              </div>
+
+              <fieldset class="color-field">
+                <legend>挑一盏莲灯的颜色</legend>
+                <div class="color-options">
+                  <label class="color-option">
+                    <input type="radio" name="wishColor" value="gold" checked>
+                    <span class="color-swatch color-swatch--gold" aria-hidden="true"></span>
+                    <span>暖金</span>
+                  </label>
+                  <label class="color-option">
+                    <input type="radio" name="wishColor" value="berry">
+                    <span class="color-swatch color-swatch--berry" aria-hidden="true"></span>
+                    <span>朱砂</span>
+                  </label>
+                  <label class="color-option">
+                    <input type="radio" name="wishColor" value="mint">
+                    <span class="color-swatch color-swatch--mint" aria-hidden="true"></span>
+                    <span>石青</span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <button class="btn btn--primary btn--lg wish-form__submit" id="wishSubmit" type="submit">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+                <span>点亮莲灯</span>
+              </button>
+              <p class="form-status" id="wishStatus" role="status" aria-live="polite"></p>
+              <p class="privacy-note">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                愿望只保存在你的浏览器里，不会上传到任何地方。
+              </p>
+            </form>
+          </div>
+
+          <div class="wish-stage glass reveal" data-delay="1">
+            <div class="wish-stage__head">
+              <span class="wish-stage__label"><i aria-hidden="true"></i> LANTERN POND · 祈福莲灯</span>
+              <span class="wish-stage__count" id="wishCountChip">池中已有 3 盏莲灯</span>
+            </div>
+
+            <div class="tree-wrap" id="treeWrap">
+              <div class="wish-bubble" id="wishBubble" role="status" aria-live="polite">
+                <span class="wish-bubble__name" id="wishBubbleName">守灯人</span>
+                <span class="wish-bubble__text" id="wishBubbleText">点一盏莲灯，看看里面的祝福。</span>
+              </div>
+
+              <svg class="wish-tree" viewBox="0 0 460 500" fill="none" role="img" aria-label="一轮金色满月悬在莲池之上，飞天飘带绕月而舞，池面漂着盏盏莲灯">
+                <defs>
+                  <radialGradient id="moonHalo" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#ffc56e" stop-opacity=".5"/>
+                    <stop offset="45%" stop-color="#ff8a4d" stop-opacity=".16"/>
+                    <stop offset="100%" stop-color="#ff6a4d" stop-opacity="0"/>
+                  </radialGradient>
+                  <radialGradient id="moonDisc" cx="42%" cy="38%" r="66%">
+                    <stop offset="0%" stop-color="#fff7e0"/>
+                    <stop offset="45%" stop-color="#ffdf9e"/>
+                    <stop offset="100%" stop-color="#f0a557"/>
+                  </radialGradient>
+                  <linearGradient id="pondGrad" x1="0" y1="386" x2="0" y2="478" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2a6fa8" stop-opacity=".5"/>
+                    <stop offset="55%" stop-color="#123f78" stop-opacity=".68"/>
+                    <stop offset="100%" stop-color="#0b2350" stop-opacity=".85"/>
+                  </linearGradient>
+                  <linearGradient id="duneGrad" x1="0" y1="360" x2="0" y2="430" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#5b3a8a" stop-opacity=".5"/>
+                    <stop offset="100%" stop-color="#1a1a52" stop-opacity="0"/>
+                  </linearGradient>
+                  <linearGradient id="ribbonA" x1="8" y1="330" x2="300" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#ff6a4d"/><stop offset="50%" stop-color="#ffc56e"/><stop offset="100%" stop-color="#ff8a4d"/>
+                  </linearGradient>
+                  <linearGradient id="ribbonB" x1="452" y1="330" x2="200" y2="60" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#2fc7a8"/><stop offset="55%" stop-color="#4fb3e0"/><stop offset="100%" stop-color="#ffe0a8"/>
+                  </linearGradient>
+                  <filter id="moonGlow" x="-60%" y="-60%" width="220%" height="220%">
+                    <feGaussianBlur stdDeviation="10" result="blur"/>
+                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                  <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+                    <feGaussianBlur stdDeviation="3" result="blur"/>
+                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                </defs>
+
+                <!-- 月晕与光环 -->
+                <circle cx="230" cy="150" r="152" fill="url(#moonHalo)"/>
+                <circle class="garland" cx="230" cy="150" r="130" stroke="#ffe0a8" stroke-opacity=".42" stroke-width="1.6" stroke-dasharray="3 9"/>
+                <circle class="garland garland--berry" cx="230" cy="150" r="147" stroke="#ffc56e" stroke-opacity=".22" stroke-width="1.2" stroke-dasharray="2 12"/>
+
+                <!-- 满月 -->
+                <g filter="url(#moonGlow)">
+                  <circle cx="230" cy="150" r="104" fill="url(#moonDisc)"/>
+                </g>
+                <circle cx="196" cy="120" r="22" fill="#f0a557" opacity=".22"/>
+                <circle cx="262" cy="176" r="16" fill="#f0a557" opacity=".2"/>
+                <circle cx="252" cy="104" r="9" fill="#f0a557" opacity=".18"/>
+
+                <!-- 绕月飞舞的飘带（虚线流光） -->
+                <path class="garland" d="M10 320 C 70 252, 96 122, 190 64" stroke="url(#ribbonA)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14" filter="url(#softGlow)"/>
+                <path class="garland garland--berry" d="M450 332 C 392 264, 370 132, 276 68" stroke="url(#ribbonB)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 15" filter="url(#softGlow)"/>
+                <path class="garland" d="M36 372 C 54 332, 122 302, 170 324 C 210 342, 246 336, 300 302" stroke="url(#ribbonA)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 13" opacity=".8"/>
+
+                <!-- 星点 -->
+                <g class="fairy-lights">
+                  <circle cx="118" cy="128" r="3.6" fill="#ffe2a8"/><circle cx="342" cy="112" r="4.2" fill="#fff6dd"/>
+                  <circle cx="150" cy="66" r="3" fill="#9fd8ff"/><circle cx="300" cy="44" r="3.4" fill="#ffe2a8"/>
+                  <circle cx="72" cy="210" r="3.8" fill="#ffb3a0"/><circle cx="396" cy="204" r="3.4" fill="#6fe0d0"/>
+                  <circle cx="232" cy="24" r="3" fill="#fff6dd"/><circle cx="420" cy="300" r="3.2" fill="#ffe2a8"/>
+                  <circle cx="40" cy="300" r="3" fill="#9fd8ff"/><circle cx="260" cy="262" r="2.8" fill="#ffe2a8"/>
+                  <circle cx="178" cy="268" r="2.6" fill="#ffb3a0"/>
+                </g>
+
+                <!-- 远沙丘 -->
+                <path d="M0 394 C 70 368, 150 374, 230 390 C 310 374, 390 370, 460 392 L 460 432 L 0 432 Z" fill="url(#duneGrad)"/>
+
+                <!-- 莲池 -->
+                <ellipse cx="230" cy="434" rx="206" ry="46" fill="url(#pondGrad)"/>
+                <ellipse cx="230" cy="434" rx="206" ry="46" stroke="#9fd8ff" stroke-opacity=".28" stroke-width="1.4"/>
+                <ellipse cx="230" cy="430" rx="150" ry="26" stroke="#ffe0a8" stroke-opacity=".2" stroke-width="1.2" stroke-dasharray="4 10"/>
+                <path d="M136 416 q 16 -8 32 0 M 268 446 q 18 -9 36 0 M 316 410 q 14 -7 28 0" stroke="#fff6dd" stroke-opacity=".36" stroke-width="1.6" stroke-linecap="round"/>
+
+                <!-- 月中倒影 -->
+                <path d="M198 424 q 32 10 64 0 M 208 436 q 22 8 44 0 M 216 448 q 14 5 28 0" stroke="#ffc56e" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+
+                <!-- 池心莲花 -->
+                <g filter="url(#softGlow)" opacity=".92">
+                  <path d="M230 482 C 216 468, 216 458, 230 452 C 244 458, 244 468, 230 482 Z" fill="#ffb3a0"/>
+                  <path d="M211 477 C 200 465, 206 455, 222 453 C 220 462, 217 470, 211 477 Z" fill="#ffe0a8"/>
+                  <path d="M249 477 C 260 465, 254 455, 238 453 C 240 462, 243 470, 249 477 Z" fill="#ffe0a8"/>
+                </g>
+              </svg>
+
+              <div class="bauble-layer" id="baubleLayer"></div>
+              <span class="tree-spark tree-spark--1" aria-hidden="true"></span>
+              <span class="tree-spark tree-spark--2" aria-hidden="true"></span>
+              <span class="tree-spark tree-spark--3" aria-hidden="true"></span>
+              <span class="tree-spark tree-spark--4" aria-hidden="true"></span>
+            </div>
+
+            <div class="wish-list-wrap">
+              <p class="wish-list__title"><span>最新祝福</span><i aria-hidden="true"></i></p>
+              <ul class="wish-list" id="wishList"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== 敦煌宝匣 ====== -->
+    <section class="section gift" id="gift" aria-labelledby="giftTitle">
+      <div class="gift-bg" aria-hidden="true">
+        <span class="gift-bg__beam"></span>
+        <span class="gift-bg__ring gift-bg__ring--one"></span>
+        <span class="gift-bg__ring gift-bg__ring--two"></span>
+      </div>
+      <div class="container gift-inner">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow"><span class="eyebrow__num">04</span> ONE MORE THING <span class="eyebrow__sep" aria-hidden="true">/</span> 最后的彩蛋</p>
+          <h2 class="section-title" id="giftTitle">最后，打开一只<em>敦煌宝匣</em></h2>
+          <p class="section-lead">不用回礼，也不用客气。点一下漆盒，把里面藏着的祝福带走。</p>
+        </header>
+
+        <div class="gift-stage reveal" data-delay="1">
+          <button class="gift-trigger" id="giftTrigger" type="button" aria-haspopup="dialog" aria-controls="giftDialog" aria-expanded="false">
+            <span class="sr-only">打开敦煌宝匣</span>
+            <span class="gift-scene" aria-hidden="true">
+              <span class="gift-beam"></span>
+              <span class="gift-sparkles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="gift-box" id="giftBox">
+                <span class="gift-lid">
+                  <span class="gift-face gift-face--lid-top"></span>
+                  <span class="gift-face gift-face--lid-front"></span>
+                  <span class="gift-face gift-face--lid-back"></span>
+                  <span class="gift-face gift-face--lid-left"></span>
+                  <span class="gift-face gift-face--lid-right"></span>
+                  <span class="gift-bow"><i></i><i></i><b></b></span>
+                </span>
+                <span class="gift-body">
+                  <span class="gift-face gift-face--front"></span>
+                  <span class="gift-face gift-face--back"></span>
+                  <span class="gift-face gift-face--left"></span>
+                  <span class="gift-face gift-face--right"></span>
+                  <span class="gift-face gift-face--bottom"></span>
+                </span>
+              </span>
+              <span class="gift-shadow"></span>
+            </span>
+            <span class="gift-trigger__cta">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/></svg>
+              <span id="giftTriggerText">打开宝匣</span>
+            </span>
+          </button>
+          <p class="gift-hint">点击漆盒 · 看看里面藏着什么</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand" href="#top" aria-label="李诗妍 · 敦煌神女，返回顶部">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="26" height="26" fill="none"><path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand__text">李诗妍 <small>SHIYAN</small></span>
+        </a>
+        <p>一舞流云，再舞惊鸿。</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="页脚导航">
+        <a href="#wonders">飞天三式</a>
+        <a href="#moments">光影瞬间</a>
+        <a href="#wish">祈福莲灯</a>
+        <a href="#gift">敦煌宝匣</a>
+        <a href="#top">回到顶部</a>
+      </nav>
+      <p class="site-footer__copy">© 2026 李诗妍 · 敦煌神女 <span aria-hidden="true">·</span> Made with starlight, silk &amp; a little Dunhuang magic.</p>
+    </div>
+  </footer>
+
+  <!-- ====== 移动端底部导航 ====== -->
+  <nav class="dock" aria-label="快捷导航">
+    <a href="#wonders" data-dock="wonders">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/><path d="M5 20h14"/></svg>
+      <span>飞天</span>
+    </a>
+    <a href="#moments" data-dock="moments">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3.2"/><path d="M17.5 8.5h.01"/></svg>
+      <span>光影</span>
+    </a>
+    <a href="#wish" data-dock="wish">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 1 0-7.4 7.4L12 21l8.8-8a5.2 5.2 0 0 0 0-7.4z"/></svg>
+      <span>祈愿</span>
+    </a>
+    <a href="#gift" data-dock="gift">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
+      <span>宝匣</span>
+    </a>
+  </nav>
+
+  <!-- ====== 礼物弹窗 ====== -->
+  <dialog class="gift-dialog" id="giftDialog" aria-labelledby="giftDialogTitle">
+    <div class="gift-card" id="giftCard">
+      <button class="icon-btn gift-card__close" id="giftDialogClose" type="button" aria-label="关闭礼物">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <div class="gift-card__confetti" id="giftConfetti" aria-hidden="true"></div>
+      <p class="gift-card__eyebrow">A LITTLE TREASURE FOR YOU</p>
+      <div class="gift-card__star" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40" fill="none"><path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/></svg>
+      </div>
+      <h2 id="giftDialogTitle">愿你如飞天，自在发光</h2>
+      <p class="gift-card__poem">有风，有光，有舞台；<br>有掌声，也有一直向前的勇气。</p>
+      <p class="gift-card__wish" id="giftEcho" hidden></p>
+      <p class="gift-card__sign">To 李诗妍 · From <span id="giftName">亲爱的你</span></p>
+      <button class="btn btn--dark" id="giftAccept" type="button" autofocus>收下这份祝福</button>
+      <p class="gift-card__tiny">李诗妍 · 敦煌神女 2026</p>
+    </div>
+  </dialog>
+
+  <!-- 全页流金微尘画布 -->
+  <canvas class="snow-canvas" id="snowCanvas" aria-hidden="true"></canvas>
+  <!-- 全局轻提示 -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/tree-scene.js" defer></script>
+  <script src="js/snow.js" defer></script>
+  <script src="js/music.js" defer></script>
+  <script src="js/wish.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/gift.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

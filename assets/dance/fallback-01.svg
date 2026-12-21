@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="流云飞袖 — 敦煌神女插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121a52"/><stop offset=".55" stop-color="#2a1a5e"/><stop offset="1" stop-color="#080a20"/></linearGradient>
+    <radialGradient id="moon" cx="42%" cy="38%" r="66%"><stop offset="0" stop-color="#fff7e0"/><stop offset=".45" stop-color="#ffdf9e"/><stop offset="1" stop-color="#f0a557"/></radialGradient>
+    <linearGradient id="ribA" x1="80" y1="780" x2="720" y2="120" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff6a4d"/><stop offset=".5" stop-color="#ffc56e"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient>
+    <linearGradient id="ribB" x1="60" y1="300" x2="740" y2="820" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe0a8"/><stop offset=".5" stop-color="#ff6a4d"/><stop offset="1" stop-color="#d63f2b"/></linearGradient>
+    <linearGradient id="skirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a4d"/><stop offset=".55" stop-color="#ff6a4d"/><stop offset="1" stop-color="#ffe9d6"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb066"/><stop offset="1" stop-color="#ff6a4d"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="270" fill="url(#moon)" opacity=".2"/>
+  <circle cx="400" cy="400" r="186" fill="url(#moon)" opacity=".92"/>
+  <path d="M50 540 C 110 250, 360 110, 744 180" fill="none" stroke="url(#ribA)" stroke-width="34" stroke-linecap="round" opacity=".95"/>
+  <path d="M110 730 C 60 540, 150 360, 420 292" fill="none" stroke="url(#ribB)" stroke-width="24" stroke-linecap="round" opacity=".9"/>
+  <path d="M734 760 C 650 884, 420 902, 236 796" fill="none" stroke="url(#ribA)" stroke-width="28" stroke-linecap="round" opacity=".9"/>
+  <g>
+    <ellipse cx="404" cy="902" rx="160" ry="18" fill="#04061a" opacity=".6"/>
+    <path d="M400 556 C 328 640, 268 780, 248 882 L 562 882 C 532 760, 472 640, 412 556 Z" fill="url(#skirt)"/>
+    <path d="M344 700 C 380 640, 432 640, 466 700 L 456 742 C 420 700, 386 700, 356 742 Z" fill="#2fc7a8" opacity=".92"/>
+    <path d="M372 496 C 360 538, 360 570, 374 600 L 432 600 C 446 570, 446 538, 434 496 Z" fill="url(#top)"/>
+    <circle cx="403" cy="460" r="34" fill="#ffe2c4"/>
+    <path d="M368 450 C 372 408, 434 408, 438 450 C 420 434, 386 434, 368 450 Z" fill="#1a1030"/>
+    <circle cx="403" cy="396" r="14" fill="#ffc56e"/>
+    <path d="M370 518 C 308 498, 250 438, 208 356" fill="none" stroke="#ff8a4d" stroke-width="22" stroke-linecap="round"/>
+    <path d="M432 518 C 502 470, 562 398, 602 326" fill="none" stroke="#ffb066" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="208" cy="356" r="14" fill="#ffe2c4"/>
+    <circle cx="602" cy="326" r="14" fill="#ffe2c4"/>
+  </g>
+  <g fill="#fff6dd">
+    <circle cx="120" cy="140" r="6" opacity=".8"/><circle cx="680" cy="110" r="8" opacity=".7"/><circle cx="620" cy="560" r="5" opacity=".6"/>
+    <circle cx="150" cy="640" r="5" opacity=".6"/><circle cx="700" cy="430" r="4" opacity=".7"/><circle cx="260" cy="84" r="4" opacity=".6"/>
+  </g>
+</svg>
