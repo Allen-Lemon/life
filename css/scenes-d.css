@@ -136,26 +136,30 @@
 .xmas-canvas.is-dragging { cursor: grabbing; }
 
 .xmas-hint {
-  position: absolute;
-  left: 50%;
-  bottom: 8px;
-  translate: -50% 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px clamp(12px, 4vw, 28px);
+  margin-top: 14px;
+  color: var(--text-soft);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+.xmas-hint > span {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 14px;
-  border-radius: var(--radius-pill);
-  background: rgba(6, 5, 18, 0.52);
-  border: 1px solid rgba(255, 224, 168, 0.18);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
-  color: var(--text-soft);
-  font-size: 0.76rem;
-  letter-spacing: 0.04em;
-  white-space: nowrap;
-  pointer-events: none;
+  gap: 4px;
 }
-.xmas-hint b { color: var(--gold-300); margin: 0 2px; }
+.xmas-hint svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: var(--gold-300);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 
 .xmas-empty {
   position: absolute;
@@ -215,7 +219,7 @@
 .xmas-status {
   flex-basis: 100%;
   margin: 0;
-  min-height: 1.4em;
+  min-height: 0;
   text-align: center;
   font-size: 0.86rem;
   font-weight: 600;
@@ -314,14 +318,25 @@
 .xmas-lightbox .btn { min-height: 46px; }
 
 /* ---------- Responsive ---------- */
+@media (max-width: 900px), (pointer: coarse) {
+  .xmas-empty, .xmas-hint__wheel { display: none; }
+  .xmas-hint, .xmas-controls > *, .xmas-thumb {
+    scroll-margin-bottom: calc(var(--dock-space) + env(safe-area-inset-bottom, 0px) + 8px);
+  }
+}
 @media (max-width: 640px) {
   .xmas-canvas-wrap { height: clamp(420px, 112vw, 540px); border-radius: 22px; }
-  .xmas-tools { right: 10px; top: 10px; gap: 6px; flex-direction: row; }
-  .xmas-hint { font-size: 0.68rem; padding: 6px 12px; bottom: 10px; white-space: normal; text-align: center; line-height: 1.55; max-width: calc(100% - 24px); }
-  .xmas-empty { font-size: 0.78rem; padding: 8px 12px 8px 10px; top: 62px; }
-  .xmas-controls .xmas-upload { padding-inline: 22px; font-size: 0.96rem; }
-  .xmas-upload svg { display: none; }
-}
-@media (max-width: 400px) {
-  .xmas-controls .xmas-upload { width: 100%; }
+  .xmas-tools { right: 10px; top: 10px; flex-direction: row; }
+  .xmas-hint { justify-content: space-evenly; column-gap: 8px; }
+  .xmas-controls { column-gap: 10px; }
+  .xmas-controls .btn {
+    min-height: 48px;
+    padding: 10px 14px;
+    font-size: 0.96rem;
+    line-height: 1.4;
+    white-space: normal;
+    text-align: center;
+  }
+  .xmas-upload { flex: 1 1 auto; gap: 6px; }
+  .xmas-upload__detail { display: none; }
 }

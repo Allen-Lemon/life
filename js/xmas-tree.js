@@ -1304,7 +1304,6 @@
       refreshUi();
       if (reduced) draw();
       if (window.NoelUI && window.NoelUI.gust) window.NoelUI.gust(0.9);
-      if (window.NoelUI && window.NoelUI.toast) window.NoelUI.toast('已挂上 ' + added + ' 颗照片圣诞球 · Merry Christmas！');
       var msg = '已挂上 ' + added + ' 颗照片圣诞球';
       if (failed) msg += '（' + failed + ' 张无法读取，已跳过）';
       if (!saved) msg += '；浏览器存储空间不足，本次刷新后不会保留';
@@ -1319,7 +1318,7 @@
     buildOrnamentSet();
     refreshUi();
     if (reduced) draw();
-    if (window.NoelUI && window.NoelUI.toast) window.NoelUI.toast('已取下这颗圣诞球');
+    setStatus('已取下这颗圣诞球。');
   }
 
   if (input) {
@@ -1339,9 +1338,8 @@
       savePhotos();
       buildOrnamentSet();
       refreshUi();
-      setStatus('');
+      setStatus('已清空圣诞树上的照片。');
       if (reduced) draw();
-      if (window.NoelUI && window.NoelUI.toast) window.NoelUI.toast('已清空圣诞树上的照片');
     });
   }
 
