@@ -27,9 +27,9 @@
   --berry-300: #ff9d7e;
   --berry-400: #ff6a4d;   /* 朱砂 · cinnabar */
   --berry-500: #d63f2b;   /* 朱砂 · deep */
-  --pine-200: #a8efe6;    /* 石绿 · malachite */
-  --pine-300: #6fe0d0;
-  --pine-400: #2fc7a8;
+  --pine-200: #b4f2da;    /* 石绿 · malachite / Christmas pine */
+  --pine-300: #7de6b8;
+  --pine-400: #2fc98c;
   --azure: #4f9fe0;       /* 石青 · azurite */
   --ice: #9fd8ff;
 
@@ -515,6 +515,10 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   color: var(--gold-200);
   background: rgba(255, 197, 110, 0.12);
 }
+@media (max-width: 1080px) {
+  .primary-nav a { padding: 0 10px; font-size: 0.9rem; }
+  .brand__text small { display: none; }
+}
 
 .header-actions { display: flex; align-items: center; gap: 10px; flex: none; }
 
@@ -680,6 +684,46 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   filter: blur(0.5px);
   box-shadow: 0 0 140px 46px rgba(255, 197, 110, 0.2), 0 0 60px 14px rgba(255, 138, 77, 0.16);
   animation: moonBreath 9s ease-in-out infinite;
+}
+
+/* Santa hat perched on the moon (pure CSS, no image) */
+.hero-moon .santa-hat {
+  position: absolute;
+  left: 22%;
+  top: -17%;
+  width: 58%;
+  height: 42%;
+  rotate: 9deg;
+  pointer-events: none;
+}
+.santa-hat::before {
+  content: "";
+  position: absolute;
+  inset: 0 4% 14% 4%;
+  background: radial-gradient(120% 120% at 30% 0%, #ff8a75 0%, #e6392f 55%, #bf1f1f 100%);
+  clip-path: polygon(44% 0%, 70% 40%, 96% 82%, 100% 100%, 50% 100%, 0% 100%, 6% 84%, 20% 56%);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.32));
+}
+.santa-hat::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 32%;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf7 0%, #f4e7da 68%, #e2d0be 100%);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.34), inset 0 -4px 8px rgba(120, 90, 60, 0.18);
+}
+.santa-hat i {
+  position: absolute;
+  left: 10%;
+  top: 0;
+  width: 24%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fffef9, #f1e3d4 60%, #d6c2ae);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
 }
 
 .hero-eyebrow {

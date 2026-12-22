@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080a20">
-  <meta name="description" content="李诗妍 · 敦煌神女：一舞流云，再舞惊鸿。3D 星辉飘带、莫高窟月轮、祈福莲池与敦煌宝匣，把千年前的风，跳给此刻的你看。">
-  <meta property="og:title" content="李诗妍 · 敦煌神女">
-  <meta property="og:description" content="一舞流云，再舞惊鸿。走进李诗妍的敦煌神女之夜。">
+  <meta name="description" content="李诗妍 · 敦煌神女 × 圣诞奇遇夜：一舞流云，再舞惊鸿。上传照片，挂上会旋转的 3D 圣诞树；星辉飘带、祈福莲灯与圣诞礼盒，把冬夜过成一场发光的梦。">
+  <meta property="og:title" content="李诗妍 · 敦煌神女 × 圣诞奇遇夜">
+  <meta property="og:description" content="一舞流云，再舞惊鸿。把你的照片挂上 3D 圣诞树，走进李诗妍的圣诞奇遇夜。">
   <meta property="og:type" content="website">
-  <title>李诗妍 · 敦煌神女｜一舞流云，再舞惊鸿</title>
+  <title>李诗妍 · 敦煌神女｜圣诞奇遇夜 — 一舞流云，再舞惊鸿</title>
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080a20'/%3E%3Cpath d='M32 6c2.4 16.4 11.4 25.4 28 26-16.6.6-25.6 9.6-28 26-2.4-16.4-11.4-25.4-28-26 16.6-.6 25.6-9.6 28-26z' fill='%23ffc56e'/%3E%3C/svg%3E">
 
@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="css/scenes-a.css">
   <link rel="stylesheet" href="css/scenes-b.css">
   <link rel="stylesheet" href="css/scenes-c.css">
+  <link rel="stylesheet" href="css/scenes-d.css">
 
   <script>
     (function () {
@@ -39,7 +40,7 @@
   </script>
   <noscript>
     <style>
-      #preloader, .cursor-glow, .snow-canvas, .dock, .ribbon__toggle, .orbit-controls, .toast { display: none !important; }
+      #preloader, .cursor-glow, .snow-canvas, .dock, .ribbon__toggle, .orbit-controls, .toast, .xmas-stage { display: none !important; }
       .reveal, .hero-title__line, .hero-eyebrow, .hero-cn, .hero-desc, .hero-actions, .countdown-card, .hero-hint, .scroll-cue { opacity: 1 !important; translate: none !important; transform: none !important; }
       .orbit-stage { overflow-x: auto; height: auto; perspective: none; }
       .orbit-ring { position: static; width: auto; height: auto; margin: 0; transform: none; }
@@ -52,7 +53,7 @@
   <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
   <!-- ====== 开场加载 ====== -->
-  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="正在展开敦煌星夜">
+  <div class="preloader" id="preloader" role="status" aria-live="polite" aria-label="正在点亮圣诞星夜">
     <div class="preloader__inner">
       <div class="preloader__star" aria-hidden="true">
         <svg viewBox="0 0 64 64" width="56" height="56" fill="none">
@@ -60,7 +61,7 @@
         </svg>
       </div>
       <p class="preloader__brand">李诗妍 <span>SHIYAN</span></p>
-      <p class="preloader__text">正在展开敦煌星夜…</p>
+      <p class="preloader__text">正在点亮圣诞星夜…</p>
       <div class="preloader__bar" aria-hidden="true"><span id="preloaderBar"></span></div>
       <p class="preloader__percent" aria-hidden="true"><span id="preloaderPercent">0</span>%</p>
     </div>
@@ -81,17 +82,18 @@
       <nav class="primary-nav" aria-label="主导航">
         <a href="#wonders" data-nav="wonders">飞天三式</a>
         <a href="#moments" data-nav="moments">光影瞬间</a>
+        <a href="#xmas" data-nav="xmas">圣诞树</a>
         <a href="#wish" data-nav="wish">祈福莲灯</a>
-        <a href="#gift" data-nav="gift">敦煌宝匣</a>
+        <a href="#gift" data-nav="gift">圣诞礼物</a>
       </nav>
 
       <div class="header-actions">
-        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="开启敦煌氛围音乐">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="开启圣诞氛围音乐">
           <span class="sound-toggle__bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <span class="sound-toggle__label" aria-hidden="true">音乐</span>
         </button>
-        <a class="btn btn--small btn--primary header-cta" href="#wonders">
-          <span>观舞</span>
+        <a class="btn btn--small btn--primary header-cta" href="#xmas">
+          <span>挂照片</span>
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -101,7 +103,7 @@
   <main id="main">
     <!-- ====== HERO ====== -->
     <section class="hero" id="top" aria-labelledby="heroTitle">
-      <div class="hero-moon" id="heroMoon" aria-hidden="true"></div>
+      <div class="hero-moon" id="heroMoon" aria-hidden="true"><span class="santa-hat"><i></i></span></div>
       <canvas class="hero-canvas" id="treeCanvas" role="img" aria-label="由万点星光组成的 3D 敦煌飞天场景：飘带绕月而舞，莲台生辉，可以拖动旋转，点击洒下金粉"></canvas>
       <div class="hero-aurora" aria-hidden="true">
         <span class="aurora aurora--gold"></span>
@@ -119,10 +121,10 @@
         <div class="hero-copy">
           <p class="eyebrow hero-eyebrow">
             <span class="live-dot" aria-hidden="true"></span>
-            DUNHUANG · MOGAO CAVES <span class="eyebrow__sep" aria-hidden="true">/</span> 敦煌神女
+            MERRY CHRISTMAS <span class="eyebrow__sep" aria-hidden="true">/</span> 圣诞奇遇夜 · 敦煌神女
           </p>
 
-          <h1 class="hero-title" id="heroTitle" aria-label="李诗妍 · 敦煌神女">
+          <h1 class="hero-title" id="heroTitle" aria-label="李诗妍 · 敦煌神女 · 圣诞奇遇夜">
             <span class="hero-title__line hero-title__line--one" aria-hidden="true">李诗妍</span>
             <span class="hero-title__line hero-title__line--two" aria-hidden="true"><span class="hero-title__latin">Li Shiyan</span>
               <svg class="hero-title__spark" viewBox="0 0 64 64" width="30" height="30" fill="none" aria-hidden="true">
@@ -131,8 +133,8 @@
             </span>
           </h1>
 
-          <p class="hero-cn">一舞流云，再舞<strong>惊鸿</strong>。</p>
-          <p class="hero-desc">从莫高窟壁画里走出的神女，彩带当风，莲步生花。拖转面前这片星辉与飘带，看李诗妍把千年前的风，跳给此刻的你看。</p>
+          <p class="hero-cn">当敦煌神女，遇上<strong>圣诞星夜</strong>。</p>
+          <p class="hero-desc">从莫高窟壁画里走出的神女，走进了飘着雪的圣诞夜。拖转这片星辉与飘带，看李诗妍把千年前的风，跳给此刻的你看。</p>
 
           <div class="hero-actions">
             <a class="btn btn--primary btn--lg" href="#wonders">
@@ -182,7 +184,7 @@
     </section>
 
     <!-- ====== 滚动字幕带 ====== -->
-    <div class="ribbon" id="ribbon" aria-label="李诗妍 · 敦煌神女滚动字幕">
+    <div class="ribbon" id="ribbon" aria-label="李诗妍 · 敦煌神女 × 圣诞奇遇夜滚动字幕">
       <button class="ribbon__toggle" id="ribbonToggle" type="button" aria-label="暂停滚动字幕" aria-pressed="false">
         <svg class="icon-pause" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
         <svg class="icon-play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.9l11.2-7.2a1 1 0 0 0 0-1.8L8.5 3.9A1 1 0 0 0 7 4.8z"/></svg>
@@ -190,24 +192,24 @@
       <div class="ribbon__viewport">
         <div class="ribbon__track" id="ribbonTrack">
           <div class="ribbon__group">
-            <span>LI SHIYAN</span><i aria-hidden="true"></i>
-            <span class="is-outline">李诗妍</span><i aria-hidden="true"></i>
+            <span>MERRY CHRISTMAS</span><i aria-hidden="true"></i>
+            <span class="is-outline">圣诞快乐</span><i aria-hidden="true"></i>
+            <span>LI SHIYAN · 李诗妍</span><i aria-hidden="true"></i>
+            <span class="is-outline">敦煌神女 · 流云飞袖</span><i aria-hidden="true"></i>
+            <span>LET IT SNOW</span><i aria-hidden="true"></i>
+            <span class="is-outline">初雪 · 热可可 · 姜饼人</span><i aria-hidden="true"></i>
             <span>DUNHUANG · CELESTIAL</span><i aria-hidden="true"></i>
-            <span class="is-outline">流云飞袖 · 一舞惊鸿</span><i aria-hidden="true"></i>
-            <span>MOGAO CAVES</span><i aria-hidden="true"></i>
-            <span class="is-outline">彩带当风 · 莲步生花</span><i aria-hidden="true"></i>
-            <span>CELESTIAL DANCE</span><i aria-hidden="true"></i>
-            <span class="is-outline">一眼千年 · 敦煌入梦</span><i aria-hidden="true"></i>
+            <span class="is-outline">一眼千年 · 一舞惊鸿</span><i aria-hidden="true"></i>
           </div>
           <div class="ribbon__group" aria-hidden="true">
-            <span>LI SHIYAN</span><i></i>
-            <span class="is-outline">李诗妍</span><i></i>
+            <span>MERRY CHRISTMAS</span><i></i>
+            <span class="is-outline">圣诞快乐</span><i></i>
+            <span>LI SHIYAN · 李诗妍</span><i></i>
+            <span class="is-outline">敦煌神女 · 流云飞袖</span><i></i>
+            <span>LET IT SNOW</span><i></i>
+            <span class="is-outline">初雪 · 热可可 · 姜饼人</span><i></i>
             <span>DUNHUANG · CELESTIAL</span><i></i>
-            <span class="is-outline">流云飞袖 · 一舞惊鸿</span><i></i>
-            <span>MOGAO CAVES</span><i></i>
-            <span class="is-outline">彩带当风 · 莲步生花</span><i></i>
-            <span>CELESTIAL DANCE</span><i></i>
-            <span class="is-outline">一眼千年 · 敦煌入梦</span><i></i>
+            <span class="is-outline">一眼千年 · 一舞惊鸿</span><i></i>
           </div>
         </div>
       </div>
@@ -334,15 +336,70 @@
       </div>
     </section>
 
+    <!-- ====== 圣诞星愿树（3D 照片圣诞树） ====== -->
+    <section class="section xmas" id="xmas" aria-labelledby="xmasTitle">
+      <div class="section-glow section-glow--pine" aria-hidden="true"></div>
+      <div class="container">
+        <header class="section-head section-head--center reveal">
+          <p class="eyebrow"><span class="eyebrow__num">03</span> YOUR PHOTO TREE <span class="eyebrow__sep" aria-hidden="true">/</span> 圣诞星愿树</p>
+          <h2 class="section-title" id="xmasTitle">把你的照片，挂上<em>3D 圣诞树</em></h2>
+          <p class="section-lead">上传一张喜欢的照片，它会变成一颗发光的圣诞球，挂到这棵立体圣诞树上。上、下、左、右都能拖着转，也可以放大缩小——从每个角度看看你的圣诞夜。</p>
+        </header>
+
+        <div class="xmas-stage glass reveal" data-delay="1">
+          <div class="xmas-stage__head">
+            <span class="xmas-stage__label"><i aria-hidden="true"></i> MERRY CHRISTMAS · 3D PHOTO TREE</span>
+            <span class="xmas-stage__count" id="xmasCount">已挂上 0 张照片</span>
+          </div>
+
+          <div class="xmas-canvas-wrap" id="xmasWrap">
+            <canvas id="xmasCanvas" class="xmas-canvas" role="img" aria-label="一棵可 360 度旋转、可放大缩小的真实感立体圣诞树：层层松枝、螺旋彩灯、树顶金星、红色花盆与树下礼物盒，树上挂着圣诞球和你的照片；可拖动旋转，滚轮或双指缩放，点击照片球放大查看"></canvas>
+            <div class="xmas-tools">
+              <button class="xmas-tool" id="xmasZoomIn" type="button" aria-label="放大圣诞树">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.2"/><path d="M11 8.4v5.2M8.4 11h5.2M15.6 15.6L20 20"/></svg>
+              </button>
+              <button class="xmas-tool" id="xmasZoomOut" type="button" aria-label="缩小圣诞树">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.2"/><path d="M8.4 11h5.2M15.6 15.6L20 20"/></svg>
+              </button>
+              <button class="xmas-tool" id="xmasReset" type="button" aria-label="复位视角与缩放">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4 4.5v4h4"/></svg>
+              </button>
+              <button class="xmas-tool" id="xmasSpin" type="button" aria-label="暂停自动旋转" aria-pressed="false">
+                <svg class="icon-pause" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+                <svg class="icon-play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4a1 1 0 0 0 1.5.9l11.2-7.2a1 1 0 0 0 0-1.8L8.5 3.9A1 1 0 0 0 7 4.8z"/></svg>
+              </button>
+            </div>
+            <div class="xmas-empty" id="xmasEmpty">
+              <span class="xmas-empty__ball" aria-hidden="true"></span>
+              <p>树上还空着许多位置——<strong>上传照片</strong>，让它成为今年最亮的那颗圣诞球。</p>
+            </div>
+            <div class="xmas-hint" aria-hidden="true">拖动 <b>360°</b> 旋转 <b>·</b> 滚轮 / 双指缩放 <b>·</b> 点击照片球放大</div>
+          </div>
+
+          <div class="xmas-controls">
+            <input class="sr-only" id="photoInput" type="file" accept="image/*" multiple aria-label="上传照片挂上圣诞树">
+            <label class="btn btn--primary btn--lg xmas-upload" for="photoInput">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.2l1-1.6h6.6l1 1.6h1.2A2.5 2.5 0 0 1 20 8.5v8A2.5 2.5 0 0 1 17.5 19h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.5" r="3.2"/></svg>
+              <span>上传照片，挂上圣诞树</span>
+            </label>
+            <button class="btn btn--ghost xmas-clear" id="xmasClear" type="button" hidden>清空照片</button>
+            <p class="xmas-note">支持一次选多张 · 自动裁成正方形并压缩 · 只保存在你的浏览器里，不会上传到任何地方</p>
+            <p class="form-status xmas-status" id="xmasStatus" role="status" aria-live="polite"></p>
+            <div class="xmas-thumbs" id="xmasThumbs" role="group" aria-label="已挂上圣诞树的照片"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ====== 祈福莲灯 ====== -->
     <section class="section wish" id="wish" aria-labelledby="wishTitle">
       <div class="section-glow section-glow--pine" aria-hidden="true"></div>
       <div class="container">
         <div class="wish-grid">
           <div class="wish-copy reveal">
-            <p class="eyebrow"><span class="eyebrow__num">03</span> LANTERN WISHES <span class="eyebrow__sep" aria-hidden="true">/</span> 祈福莲灯</p>
+            <p class="eyebrow"><span class="eyebrow__num">04</span> LANTERN WISHES <span class="eyebrow__sep" aria-hidden="true">/</span> 祈福莲灯</p>
             <h2 class="section-title" id="wishTitle">把祝福，<em>点亮在月下莲池</em></h2>
-            <p class="section-lead">写一句想对诗妍说的话，挑一盏喜欢的莲灯。它会亮在月下的莲池里，也会被这个夜晚好好记住。</p>
+            <p class="section-lead">写一句想对诗妍说的话，挑一盏喜欢的莲灯。它会亮在月下的莲池里，也会被这个圣诞夜好好记住。</p>
 
             <form class="wish-form glass" id="wishForm" novalidate>
               <div class="field">
@@ -506,7 +563,7 @@
       </div>
     </section>
 
-    <!-- ====== 敦煌宝匣 ====== -->
+    <!-- ====== 圣诞礼物 ====== -->
     <section class="section gift" id="gift" aria-labelledby="giftTitle">
       <div class="gift-bg" aria-hidden="true">
         <span class="gift-bg__beam"></span>
@@ -515,14 +572,14 @@
       </div>
       <div class="container gift-inner">
         <header class="section-head section-head--center reveal">
-          <p class="eyebrow"><span class="eyebrow__num">04</span> ONE MORE THING <span class="eyebrow__sep" aria-hidden="true">/</span> 最后的彩蛋</p>
-          <h2 class="section-title" id="giftTitle">最后，打开一只<em>敦煌宝匣</em></h2>
-          <p class="section-lead">不用回礼，也不用客气。点一下漆盒，把里面藏着的祝福带走。</p>
+          <p class="eyebrow"><span class="eyebrow__num">05</span> ONE MORE THING <span class="eyebrow__sep" aria-hidden="true">/</span> 圣诞礼物</p>
+          <h2 class="section-title" id="giftTitle">最后，拆一份<em>圣诞礼物</em></h2>
+          <p class="section-lead">不用回礼，也不用客气。点一下礼盒，把里面藏着的圣诞祝福带走。</p>
         </header>
 
         <div class="gift-stage reveal" data-delay="1">
           <button class="gift-trigger" id="giftTrigger" type="button" aria-haspopup="dialog" aria-controls="giftDialog" aria-expanded="false">
-            <span class="sr-only">打开敦煌宝匣</span>
+            <span class="sr-only">拆开圣诞礼物</span>
             <span class="gift-scene" aria-hidden="true">
               <span class="gift-beam"></span>
               <span class="gift-sparkles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
@@ -547,10 +604,10 @@
             </span>
             <span class="gift-trigger__cta">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4L12 3z"/></svg>
-              <span id="giftTriggerText">打开宝匣</span>
+              <span id="giftTriggerText">拆开礼物</span>
             </span>
           </button>
-          <p class="gift-hint">点击漆盒 · 看看里面藏着什么</p>
+          <p class="gift-hint">点击礼盒 · 看看里面藏着什么</p>
         </div>
       </div>
     </section>
@@ -571,11 +628,12 @@
       <nav class="site-footer__nav" aria-label="页脚导航">
         <a href="#wonders">飞天三式</a>
         <a href="#moments">光影瞬间</a>
+        <a href="#xmas">圣诞树</a>
         <a href="#wish">祈福莲灯</a>
-        <a href="#gift">敦煌宝匣</a>
+        <a href="#gift">圣诞礼物</a>
         <a href="#top">回到顶部</a>
       </nav>
-      <p class="site-footer__copy">© 2026 李诗妍 · 敦煌神女 <span aria-hidden="true">·</span> Made with starlight, silk &amp; a little Dunhuang magic.</p>
+      <p class="site-footer__copy">© 2026 李诗妍 · 敦煌神女 × 圣诞奇遇夜 <span aria-hidden="true">·</span> Made with starlight, silk, snow &amp; a little Dunhuang magic.</p>
     </div>
   </footer>
 
@@ -589,13 +647,17 @@
       <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="12" cy="12" r="3.2"/><path d="M17.5 8.5h.01"/></svg>
       <span>光影</span>
     </a>
+    <a href="#xmas" data-dock="xmas">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4 6h-2.2l3.4 5h-2.4l3.2 5H6l3.2-5H6.8l3.4-5H8z"/><path d="M12 19v2.2"/></svg>
+      <span>圣诞树</span>
+    </a>
     <a href="#wish" data-dock="wish">
       <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 5.6a5.2 5.2 0 0 0-7.4 0L12 7l-1.4-1.4a5.2 5.2 0 1 0-7.4 7.4L12 21l8.8-8a5.2 5.2 0 0 0 0-7.4z"/></svg>
       <span>祈愿</span>
     </a>
     <a href="#gift" data-dock="gift">
       <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg>
-      <span>宝匣</span>
+      <span>礼物</span>
     </a>
   </nav>
 
@@ -606,20 +668,32 @@
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
       <div class="gift-card__confetti" id="giftConfetti" aria-hidden="true"></div>
-      <p class="gift-card__eyebrow">A LITTLE TREASURE FOR YOU</p>
+      <p class="gift-card__eyebrow">A LITTLE GIFT FOR YOU</p>
       <div class="gift-card__star" aria-hidden="true">
         <svg viewBox="0 0 64 64" width="40" height="40" fill="none"><path d="M32 3c2.4 16.4 11.4 25.4 29 29-17.6 3.6-26.6 12.6-29 29-2.4-16.4-11.4-25.4-29-29 17.6-3.6 26.6-12.6 29-29z" fill="currentColor"/></svg>
       </div>
       <h2 id="giftDialogTitle">愿你如飞天，自在发光</h2>
-      <p class="gift-card__poem">有风，有光，有舞台；<br>有掌声，也有一直向前的勇气。</p>
+      <p class="gift-card__poem">有雪，有光，有舞台；<br>有掌声，也有一直向前的勇气。</p>
       <p class="gift-card__wish" id="giftEcho" hidden></p>
       <p class="gift-card__sign">To 李诗妍 · From <span id="giftName">亲爱的你</span></p>
       <button class="btn btn--dark" id="giftAccept" type="button" autofocus>收下这份祝福</button>
-      <p class="gift-card__tiny">李诗妍 · 敦煌神女 2026</p>
+      <p class="gift-card__tiny">李诗妍 · 敦煌神女 · 圣诞奇遇夜 2026</p>
     </div>
   </dialog>
 
-  <!-- 全页流金微尘画布 -->
+  <!-- ====== 圣诞树照片放大查看 ====== -->
+  <dialog class="xmas-dialog" id="xmasDialog" aria-labelledby="xmasDialogCap">
+    <div class="xmas-lightbox">
+      <button class="icon-btn xmas-lightbox__close" id="xmasDialogClose" type="button" aria-label="关闭照片">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <img id="xmasDialogImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="圣诞树上的照片" width="320" height="320">
+      <p class="xmas-lightbox__cap" id="xmasDialogCap">Merry Christmas</p>
+      <button class="btn btn--ghost btn--small" id="xmasDialogRemove" type="button">取下这颗圣诞球</button>
+    </div>
+  </dialog>
+
+  <!-- 全页飘雪与流金微尘画布 -->
   <canvas class="snow-canvas" id="snowCanvas" aria-hidden="true"></canvas>
   <!-- 全局轻提示 -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -630,6 +704,7 @@
   <script src="js/wish.js" defer></script>
   <script src="js/carousel.js" defer></script>
   <script src="js/gift.js" defer></script>
+  <script src="js/xmas-tree.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>

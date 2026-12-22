@@ -1,0 +1,327 @@
+/* ==========================================================================
+   LI SHIYAN · 敦煌神女 × 圣诞奇遇夜 — Scenes D: 3D photo Christmas tree
+   Canvas-drawn 3D tree (JS) + upload controls + thumbnails + lightbox
+   ========================================================================== */
+
+.xmas {
+  background:
+    radial-gradient(70% 55% at 50% 40%, rgba(47, 201, 140, 0.15) 0%, rgba(8, 10, 32, 0) 70%),
+    radial-gradient(50% 40% at 84% 72%, rgba(230, 57, 47, 0.12) 0%, rgba(8, 10, 32, 0) 70%),
+    linear-gradient(180deg, #080a20 0%, #0a1a26 46%, #0c1236 100%);
+}
+
+.xmas-stage {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(16px, 2.2vw, 26px);
+  border-radius: 32px;
+}
+.xmas-stage::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  z-index: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background:
+    radial-gradient(42% 32% at 10% 0%, rgba(255, 197, 110, 0.15), transparent 70%),
+    radial-gradient(42% 32% at 90% 100%, rgba(47, 201, 140, 0.13), transparent 70%);
+}
+.xmas-stage__head {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.xmas-stage__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--gold-200);
+}
+.xmas-stage__label i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--pine-300);
+  box-shadow: 0 0 10px rgba(125, 230, 184, 0.9);
+  animation: pulseDot 2.4s ease-out infinite;
+}
+.xmas-stage__count {
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 5, 18, 0.45);
+  border: 1px solid rgba(255, 224, 168, 0.2);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--gold-200);
+  white-space: nowrap;
+}
+
+/* ---------- Canvas stage (snow-globe backdrop) ---------- */
+.xmas-canvas-wrap {
+  position: relative;
+  height: clamp(440px, 56vw, 620px);
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 224, 168, 0.16);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 250, 235, 0.85) 0 1.5px, transparent 1.9px),
+    radial-gradient(circle at 26% 12%, rgba(255, 244, 220, 0.65) 0 1.2px, transparent 1.6px),
+    radial-gradient(circle at 40% 24%, rgba(255, 243, 217, 0.8) 0 1.6px, transparent 2px),
+    radial-gradient(circle at 58% 10%, rgba(190, 230, 255, 0.7) 0 1.4px, transparent 1.8px),
+    radial-gradient(circle at 71% 20%, rgba(255, 243, 217, 0.75) 0 1.5px, transparent 1.9px),
+    radial-gradient(circle at 86% 14%, rgba(255, 250, 235, 0.85) 0 1.7px, transparent 2.1px),
+    radial-gradient(circle at 93% 40%, rgba(190, 230, 255, 0.6) 0 1.2px, transparent 1.6px),
+    radial-gradient(circle at 8% 42%, rgba(255, 224, 168, 0.65) 0 1.4px, transparent 1.8px),
+    radial-gradient(circle at 18% 72%, rgba(255, 250, 235, 0.5) 0 1.2px, transparent 1.6px),
+    radial-gradient(circle at 82% 76%, rgba(255, 250, 235, 0.5) 0 1.3px, transparent 1.7px),
+    radial-gradient(64% 54% at 50% 52%, rgba(34, 94, 100, 0.5) 0%, rgba(10, 28, 42, 0.28) 55%, rgba(8, 10, 32, 0) 100%),
+    linear-gradient(180deg, #0a1e2c 0%, #0a1626 55%, #0a0f26 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), inset 0 -34px 64px -34px rgba(0, 0, 0, 0.65);
+}
+
+/* view controls (reset + auto-spin) */
+.xmas-tools {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.xmas-tool {
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 224, 168, 0.28);
+  background: rgba(6, 5, 18, 0.5);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  color: var(--gold-200);
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s var(--ease-spring), color 0.25s ease;
+}
+.xmas-tool:hover {
+  background: rgba(255, 197, 110, 0.18);
+  border-color: rgba(255, 224, 168, 0.6);
+  color: var(--gold-100);
+  transform: translateY(-1px);
+}
+.xmas-tool:active { transform: scale(0.94); }
+.xmas-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  touch-action: none;
+  cursor: grab;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.xmas-canvas.is-dragging { cursor: grabbing; }
+
+.xmas-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 5, 18, 0.52);
+  border: 1px solid rgba(255, 224, 168, 0.18);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--text-soft);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.xmas-hint b { color: var(--gold-300); margin: 0 2px; }
+
+.xmas-empty {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  translate: -50% 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: min(94%, 440px);
+  padding: 10px 16px 10px 12px;
+  border-radius: 20px;
+  background: rgba(6, 5, 18, 0.64);
+  border: 1px dashed rgba(255, 224, 168, 0.42);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: var(--text-soft);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  text-align: left;
+  pointer-events: none;
+}
+.xmas-empty strong { color: var(--gold-200); }
+.xmas-empty__ball {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff6dd, #ffc56e 55%, #e08a2e);
+  box-shadow: 0 0 14px rgba(255, 197, 110, 0.8);
+  animation: starTwinkle 2.8s ease-in-out infinite;
+}
+
+/* ---------- Controls ---------- */
+.xmas-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px 14px;
+  margin-top: 14px;
+}
+.xmas-upload { cursor: pointer; }
+#photoInput:focus-visible + .xmas-upload {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 4px;
+}
+.xmas-clear { min-height: 48px; }
+.xmas-note {
+  flex-basis: 100%;
+  margin: 0;
+  text-align: center;
+  color: var(--muted-2);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+.xmas-status {
+  flex-basis: 100%;
+  margin: 0;
+  min-height: 1.4em;
+  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-success);
+}
+.xmas-status.is-error { color: var(--color-danger); }
+
+.xmas-thumbs {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.xmas-thumbs:empty { display: none; }
+.xmas-thumb {
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 0 0 2px rgba(255, 224, 168, 0.6), 0 6px 14px -6px rgba(0, 0, 0, 0.8);
+  transition: transform 0.25s var(--ease-spring), box-shadow 0.25s ease;
+}
+.xmas-thumb:hover {
+  transform: translateY(-2px) scale(1.06);
+  box-shadow: 0 0 0 2px var(--gold-300), 0 10px 18px -6px rgba(0, 0, 0, 0.85);
+}
+.xmas-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---------- Lightbox dialog ---------- */
+.xmas-dialog {
+  width: min(92vw, 440px);
+  max-width: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  overflow: visible;
+}
+.xmas-dialog::backdrop {
+  background: rgba(5, 4, 14, 0.82);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.xmas-dialog[open] { animation: dialogFade 0.3s ease both; }
+.xmas-dialog[open]::backdrop { animation: dialogFade 0.3s ease both; }
+
+.xmas-lightbox {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 22px 24px;
+  border-radius: 28px;
+  text-align: center;
+  border: 1px solid rgba(255, 224, 168, 0.45);
+  background: radial-gradient(120% 90% at 50% 0%, #40224e 0%, #1d1a4e 48%, #0b0d28 100%);
+  box-shadow: 0 50px 120px -40px rgba(0, 0, 0, 0.9), 0 0 90px -20px rgba(255, 171, 77, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  animation: cardIn 0.5s var(--ease-spring) both;
+}
+.xmas-lightbox__close {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  width: 44px;
+  height: 44px;
+  background: rgba(255, 248, 239, 0.08);
+}
+.xmas-lightbox img {
+  width: min(100%, 320px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 224, 168, 0.85);
+  background: #10143a;
+  box-shadow: 0 0 0 6px rgba(255, 197, 110, 0.18), 0 24px 50px -20px rgba(0, 0, 0, 0.9), 0 0 44px -6px rgba(255, 171, 77, 0.55);
+}
+.xmas-lightbox__cap {
+  color: var(--gold-200);
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  line-height: 1.6;
+}
+.xmas-lightbox .btn { min-height: 46px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .xmas-canvas-wrap { height: clamp(420px, 112vw, 540px); border-radius: 22px; }
+  .xmas-tools { right: 10px; top: 10px; gap: 6px; flex-direction: row; }
+  .xmas-hint { font-size: 0.68rem; padding: 6px 12px; bottom: 10px; white-space: normal; text-align: center; line-height: 1.55; max-width: calc(100% - 24px); }
+  .xmas-empty { font-size: 0.78rem; padding: 8px 12px 8px 10px; top: 62px; }
+  .xmas-controls .xmas-upload { padding-inline: 22px; font-size: 0.96rem; }
+  .xmas-upload svg { display: none; }
+}
+@media (max-width: 400px) {
+  .xmas-controls .xmas-upload { width: 100%; }
+}

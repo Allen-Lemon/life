@@ -1,7 +1,7 @@
 /* ==========================================================================
-   LI SHIYAN · 敦煌神女 — Core UI: preloader, header, scroll spy, sound,
-   reveal, cursor glow, card tilt, ribbon, toast. (Orbit & gift live in
-   carousel.js / gift.js.)
+   LI SHIYAN · 敦煌神女 × 圣诞奇遇夜 — Core UI: preloader, header, scroll spy,
+   sound, reveal, cursor glow, card tilt, ribbon, toast. (Orbit, gift and
+   the photo Christmas tree live in carousel.js / gift.js / xmas-tree.js.)
    ========================================================================== */
 (function () {
   'use strict';
@@ -131,7 +131,7 @@
   }
   if (hint) hintTimer = window.setTimeout(hideHint, 11000);
 
-  var spyIds = ['wonders', 'moments', 'wish', 'gift'];
+  var spyIds = ['wonders', 'moments', 'xmas', 'wish', 'gift'];
   var navLinks = toArray(document.querySelectorAll('[data-nav]'));
   var dockLinks = toArray(document.querySelectorAll('[data-dock]'));
   var spyTops = [];
@@ -221,17 +221,17 @@
     var detail = (e && e.detail) || {};
     if (detail.reason === 'unsupported') {
       syncSoundUi(false);
-      toast('当前浏览器不支持网页音乐，不过星辉和飘带都还在。');
+      toast('当前浏览器不支持网页音乐，不过星辉、飘带和雪花都还在。');
       return;
     }
     syncSoundUi(!!detail.playing);
-    if (detail.playing) toast('敦煌氛围音乐已开启 · 大漠风与箜篌');
+    if (detail.playing) toast('圣诞氛围音乐已开启 · 雪夜、大漠风与箜篌');
   });
 
   if (soundBtn) {
     soundBtn.addEventListener('click', function () {
       if (!music || !music.supported) {
-        toast('当前浏览器不支持网页音乐，不过星辉和飘带都还在。');
+        toast('当前浏览器不支持网页音乐，不过星辉、飘带和雪花都还在。');
         return;
       }
       music.toggle();

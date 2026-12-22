@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LI SHIYAN · 敦煌神女 — Treasure casket: 3D lacquer box opens, dialog
+   LI SHIYAN · 敦煌神女 × 圣诞奇遇夜 — Gift box: 3D box opens, dialog
    reveals a blessing-backed card (echoes the latest lantern-pond message)
    ========================================================================== */
 (function () {
@@ -100,7 +100,7 @@
     closeTimer = window.setTimeout(function () {
       if (stage) stage.classList.remove('is-open');
       trigger.setAttribute('aria-expanded', 'false');
-      if (triggerText) triggerText.textContent = '打开宝匣';
+      if (triggerText) triggerText.textContent = '拆开礼物';
       opening = false;
     }, 420);
   }
@@ -111,7 +111,7 @@
     opening = true;
     trigger.setAttribute('aria-expanded', 'true');
     if (stage) stage.classList.add('is-open');
-    if (triggerText) triggerText.textContent = '正在开启…';
+    if (triggerText) triggerText.textContent = '正在拆开…';
     gust(0.9);
     window.clearTimeout(openTimer);
     openTimer = window.setTimeout(openDialog, reduceQ && reduceQ.matches ? 80 : 720);
@@ -121,7 +121,7 @@
   if (acceptBtn) {
     acceptBtn.addEventListener('click', function () {
       closeDialog();
-      if (window.NoelUI && window.NoelUI.toast) window.NoelUI.toast('祝福已收下 · 愿神女飞天，一路生花！');
+      if (window.NoelUI && window.NoelUI.toast) window.NoelUI.toast('祝福已收下 · 圣诞快乐！');
       gust(0.6);
     });
   }

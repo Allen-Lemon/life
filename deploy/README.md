@@ -4,8 +4,8 @@
 
 ```
 index.html
-css/        4 个 css 文件
-js/         7 个 js 文件
+css/        5 个 css 文件
+js/         8 个 js 文件
 assets/     assets/dance/ 下的 photo-01~03.jpg 与 fallback-01~03.svg
 ```
 

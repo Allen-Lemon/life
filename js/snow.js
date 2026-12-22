@@ -1,5 +1,5 @@
 /* ==========================================================================
-   LI SHIYAN · 敦煌神女 — Full-page drifting gold dust & petals overlay
+   LI SHIYAN · 敦煌神女 × 圣诞奇遇夜 — Full-page snow & gold-dust overlay
    (Canvas 2D, sprite based, DPR capped, pauses when hidden / reduced motion)
    ========================================================================== */
 (function () {
@@ -22,7 +22,7 @@
   var time = 0;
   var gust = 0;
 
-  /* Soft round sprite pre-rendered once per colour: gold dust, pale gold, cinnabar petal, malachite */
+  /* Soft round sprite pre-rendered once per colour: snow white, gold dust, cinnabar petal, malachite */
   function makeSprite(rgb) {
     var size = 64;
     var c = document.createElement('canvas');
@@ -37,20 +37,20 @@
     g.fillRect(0, 0, size, size);
     return c;
   }
-  sprites = [makeSprite('255,214,150'), makeSprite('255,240,214'), makeSprite('255,150,120'), makeSprite('160,232,220')];
+  sprites = [makeSprite('255,250,244'), makeSprite('255,214,150'), makeSprite('255,140,120'), makeSprite('160,232,220')];
 
   function rand(a, b) { return a + Math.random() * (b - a); }
 
   function makeFlake(anywhere) {
     var depth = Math.random();
     var kindRoll = Math.random();
-    var kind = kindRoll < 0.58 ? 0 : (kindRoll < 0.82 ? 1 : (kindRoll < 0.94 ? 2 : 3));
+    var kind = kindRoll < 0.62 ? 0 : (kindRoll < 0.86 ? 1 : (kindRoll < 0.95 ? 2 : 3));
     return {
       x: Math.random() * w,
       y: anywhere ? Math.random() * h : -12,
-      r: rand(0.9, 2.0) + depth * 1.9,
-      vy: rand(10, 22) + depth * 24,
-      sway: rand(12, 34) + depth * 20,
+      r: rand(1.0, 2.3) + depth * 2.0,
+      vy: rand(13, 28) + depth * 30,
+      sway: rand(10, 28) + depth * 16,
       swayFreq: rand(0.3, 0.8),
       phase: Math.random() * Math.PI * 2,
       alpha: rand(0.35, 0.8) * (0.55 + depth * 0.45),
@@ -61,7 +61,7 @@
   }
 
   function build() {
-    var count = Math.max(28, Math.min(92, Math.round((w * h) / 19000)));
+    var count = Math.max(42, Math.min(120, Math.round((w * h) / 12000)));
     flakes = [];
     for (var i = 0; i < count; i++) flakes.push(makeFlake(true));
   }
